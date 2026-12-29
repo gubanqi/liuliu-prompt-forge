@@ -1,0 +1,4 @@
+interface:
+  display_name: "Liuliu Prompt Forge · 溜溜提示词工坊"
+  short_description: "设计、审查和迁移提示词，用具体反例和可重复测试验证输出"
+  default_prompt: "请用 $liuliu-prompt-forge 优化我的提示词，保留原有约束，给出可复用版本及一条验收用例。"
